@@ -1,20 +1,16 @@
 
-![gg  Running  - Oracle VirtualBox 13-12-2024 11 37 21 AM](https://github.com/user-attachments/assets/ea630fba-1a10-4639-b27e-16c10b443ed3)
-![Uploading g
-![Uploading gg [Running] 
-![gg  Running  - Oracle VirtualBox 13-12-2024 12 16 23 PM](https://github.com/user-attachments/assets/f5420036-706c-42ef-8f8b-72e85f31e519)
-- Oracle VirtualBox 13-12-2024 12.11.58 PM.png…]()
-g [Running] - Oracle VirtualBox 13-12-2024 11.52.31 AM.png…]()
 
-![Uploading gg [Running] - Oracle VirtualBox 13-12-2024 11.
-![gg  Running  - Oracle VirtualBox 13-12-2024 11 51 07 AM](https://github.com/user-attachments/assets/585cf711-e4dc-402b-ac7e-624df29aac7d)
-39.23 AM.png…]()
-![gg  Running  - Oracle VirtualBox 13-12-2024 1 26 00 PM](https://github.com/user-attachments/assets/094e376d-c2d5-4765-ac1f-cf8bfafe0672)
-![gg  Running  - Oracle VirtualBox 13-12-2024 2 09 55 PM](https://github.com/user-attachments/assets/7406e902-2f98-4ef1-aca5-8843c27311b0)
-![gg  Running  - Oracle VirtualBox 13-12-2024 2 43 19
-![gg  Running  - Oracle VirtualBox 13-12-2024 2 13 07 PM](https://github.com/user-attachments/assets/11d4b400-2fc6-48c5-a7b2-d4340ead2a54)
-![gg  Running  - Oracle VirtualBox 13-12-2024 2 13 28 PM](https://github.com/user-attachments/assets/fa3ec171-5619-4947-8798-a698a250770a)
- PM](https://github.com/user-attachments/assets/1d8ef583-392a-44c4-80d8-beed50666ed4)
-![gg  Running  - Oracle VirtualBox 13-12-2024 2 19 20 PM](https://github.com/user-attachments/assets/99c2ae8e-ea86-4472-bd95-74183d200c7d)
-![gg  Running  - Oracle VirtualBox 13-12-2024 2 24 30 PM](https://github.com/user-attachments/assets/ff574883-4b62-447b-a288-431ed35a2696)
-![gg  Running  - Oracle VirtualBox 13-12-2024 2 25 40 PM](https://github.com/user-attachments/assets/0b9c2171-8008-4707-b009-04c30ec8db33)
+![gg  Running  - Oracle VirtualBox 13-12-2024 11 51 07 AM](https://github.com/user-attachments/assets/26312417-78e1-4006-88ae-8395638d192c)
+![gg  Running  - Oracle VirtualBox 13-12-2024 11 37 21 AM](https://github.com/user-attachments/assets/4817472b-cc31-4913-a285-0ad88b5b9444)
+![gg  Running  - Oracle VirtualBox 13-12-2024 11 39 23 AM](https://github.com/user-attachments/assets/e07791f4-092c-47b8-b2f7-fc19e4b2fada)
+![gg  Running  - Oracle VirtualBox 13-12-2024 12 16 23 PM](https://github.com/user-attachments/assets/b4393208-42b0-4cc9-9661-df596964eeba)
+![gg  Running  - Oracle VirtualBox 13-12-2024 11 52 31 AM](https://github.com/user-attachments/assets/ffccfde1-566d-4448-a9d4-2fbf4c410cec)
+![gg  Running  - Oracle VirtualBox 13-12-2024 12 11 58 PM](https://github.com/user-attachments/assets/be5fe74a-5e72-4c83-ad56-96a734b9e426)
+![gg  Running  - Oracle VirtualBox 13-12-2024 2 43 19 PM](https://github.com/user-attachments/assets/772e38d6-a346-4c04-9be0-a3febe64f4d7)
+![gg  Running  - Oracle VirtualBox 13-12-2024 1 26 00 PM](https://github.com/user-attachments/assets/7821c062-540d-4f05-92d9-9f1fc9ef5f3c)
+![gg  Running  - Oracle VirtualBox 13-12-2024 2 09 55 PM](https://github.com/user-attachments/assets/81caafec-61c3-40e0-afea-f4257b754495)
+![gg  Running  - Oracle VirtualBox 13-12-2024 2 13 28 PM](https://github.com/user-attachments/assets/0a958aa3-5762-431d-a513-2512d99d722c)
+![gg  Running  - Oracle VirtualBox 13-12-2024 2 19 20 PM](https://github.com/user-attachments/assets/aa5a8388-050c-4cfc-9d16-1481b9156e9b)
+![gg  Running  - Oracle VirtualBox 13-12-2024 2 13 07 PM](https://github.com/user-attachments/assets/427b99b7-badb-4da8-93cb-1a839c5a3276)
+![gg  Running  - Oracle VirtualBox 13-12-2024 2 24 30 PM](https://github.com/user-attachments/assets/cdb738e4-ebb8-4743-8cb8-7bfcb6e01f07)
+![gg  Running  - Oracle VirtualBox 13-12-2024 2 25 40 PM](https://github.com/user-attachments/assets/7da85b7c-750c-487a-a3f6-24490d9de3a6)
